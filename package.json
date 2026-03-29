@@ -37,28 +37,28 @@
     "watch": "tsc -c"
   },
   "dependencies": {
-    "liquidjs": "10.24.0",
+    "liquidjs": "10.25.2",
     "package-directory": "8.2.0"
   },
   "devDependencies": {
-    "@commitlint/cli": "20.4.0",
-    "@commitlint/config-conventional": "20.4.0",
-    "@eslint/js": "9.39.2",
-    "@faker-js/faker": "10.2.0",
-    "@release-it/conventional-changelog": "10.0.4",
-    "@types/node": "24.10.9",
-    "@vitest/coverage-v8": "4.0.18",
+    "@commitlint/cli": "20.5.0",
+    "@commitlint/config-conventional": "20.5.0",
+    "@eslint/js": "9.39.4",
+    "@faker-js/faker": "10.4.0",
+    "@release-it/conventional-changelog": "10.0.6",
+    "@types/node": "24.12.0",
+    "@vitest/coverage-v8": "4.1.2",
     "del-cli": "7.0.0",
-    "eslint": "9.39.2",
-    "globals": "17.3.0",
+    "eslint": "9.39.4",
+    "globals": "17.4.0",
     "husky": "9.1.7",
-    "lint-staged": "16.2.7",
+    "lint-staged": "16.4.0",
     "prettier": "3.8.1",
     "release-it": "19.2.4",
     "testdouble": "3.20.2",
     "tsx": "4.21.0",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.54.0",
-    "vitest": "4.0.18"
+    "typescript-eslint": "8.57.2",
+    "vitest": "4.1.2"
   }
 }
