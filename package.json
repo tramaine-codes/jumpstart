@@ -1,64 +1,61 @@
 {
-  "name": "@triviumsoftware/jumpstart",
-  "type": "module",
-  "version": "0.0.0",
-  "description": "Jumpstart is a small, simple project generator based on my personal preferences.",
-  "author": "Tramaine L. Gillus",
-  "repository": {
-    "type": "git",
-    "url": "git@github.com:tgillus/jumpstart.git"
+  "allowScripts": {
+    "esbuild@0.27.2": true,
+    "fsevents@2.3.3": true
   },
-  "license": "MIT",
-  "engines": {
-    "node": ">=18",
-    "npm": ">=10"
-  },
-  "main": "./lib/index.js",
-  "types": "./lib/index.d.ts",
-  "files": [
-    "/lib"
-  ],
-  "publishConfig": {
-    "access": "public"
-  },
-  "scripts": {
-    "build": "npm run clean && npm run barrels && npm test && tsc",
-    "build:ci": "npm run clean && npm test && tsc",
-    "clean": "del ./lib ./coverage",
-    "format": "prettier . --write",
-    "lint": "eslint . --ext .js,.ts",
-    "lint:fix": "eslint . --ext .js,.ts --fix",
-    "prepack": "npm run build",
-    "prepare": "husky",
-    "release": "release-it --ci",
-    "test": "vitest run",
-    "test:cov": "vitest run --coverage",
-    "test:watch": "vitest",
-    "watch": "tsc -c"
-  },
+  "author": "Tramaine G. <contact@tramaine.dev> (https://github.com/tramaine-codes)",
+  "bugs": "https://github.com/tramaine-codes/jumpstart/issues",
   "dependencies": {
     "liquidjs": "10.25.2",
     "package-directory": "8.2.0"
   },
+  "description": "Jumpstart is a small, simple project generator based on my personal preferences.",
   "devDependencies": {
+    "@biomejs/biome": "2.6.12",
     "@commitlint/cli": "20.5.0",
     "@commitlint/config-conventional": "20.5.0",
-    "@eslint/js": "9.39.4",
     "@faker-js/faker": "10.4.0",
-    "@release-it/conventional-changelog": "10.0.6",
-    "@types/node": "24.12.0",
+    "@types/node": "26.6.12",
     "@vitest/coverage-v8": "4.1.2",
     "del-cli": "7.0.0",
-    "eslint": "9.39.4",
-    "globals": "17.4.0",
     "husky": "9.1.7",
     "lint-staged": "16.4.0",
-    "prettier": "3.8.1",
-    "release-it": "19.2.4",
+    "npm-check-updates": "23.1.1",
     "testdouble": "3.20.2",
     "tsx": "4.21.0",
-    "typescript": "5.9.3",
-    "typescript-eslint": "8.57.2",
+    "typescript": "7.1.2",
     "vitest": "4.1.2"
+  },
+  "engines": {
+    "node": "26.15.1",
+    "npm": "12.2.3"
+  },
+  "homepage": "https://github.com/tramaine-codes/jumpstart#readme",
+  "license": "MIT",
+  "name": "jumpstart",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tramaine-codes/jumpstart.git"
+  },
+  "scripts": {
+    "build": "npm run clean && npm run lint && npm run typecheck && npm test && tsc",
+    "clean": "del-cli coverage lib",
+    "format": "biome check --write --linter-enabled=false .",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "prepare": "husky",
+    "start": "node lib/index.js",
+    "test": "vitest run",
+    "test:cov": "vitest run --coverage",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p ./tsconfig.typecheck.json",
+    "watch": "tsc -w"
+  },
+  "type": "module",
+  "version": "0.0.0",
+  "volta": {
+    "node": "26.15.1",
+    "npm": "12.2.3"
   }
 }

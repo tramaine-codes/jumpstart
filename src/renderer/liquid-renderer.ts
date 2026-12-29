@@ -1,5 +1,5 @@
-import { Liquid } from 'liquidjs';
 import fs from 'node:fs';
+import { Liquid } from 'liquidjs';
 import type { Renderer } from './renderer.js';
 
 export class LiquidRenderer implements Renderer {

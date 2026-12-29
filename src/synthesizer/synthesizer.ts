@@ -1,4 +1,3 @@
-/* eslint-disable no-console */
 import type { Package } from '../pkg/package.js';
 import type { Renderer } from '../renderer/renderer.js';
 import type { Templatable } from '../template/templatable.js';

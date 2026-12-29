@@ -1,16 +1,13 @@
-/.chemist
 /coverage
-/dist
-.env
-.eslintcache
-/lib
 /node_modules
 /tmp
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+*.log
+.DS_Store
+.claude/settings.local.json
 
-log*
-npm-debug.log*
-*.swp
-yarn-debug.log*
-yarn-error.log*
-
-!log*.ts
+# Compiled output
+/lib

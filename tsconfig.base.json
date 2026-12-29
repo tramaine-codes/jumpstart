@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "lib": ["es2026"],
+    "module": "NodeNext",
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noUncheckedIndexedAccess": true,
+    "outDir": "lib",
+    "rootDir": "src",
+    "skipLibCheck": true,
+    "sourceMap": true,
+    "strict": true,
+    "target": "es2026",
+    "types": ["node"],
+    "verbatimModuleSyntax": true
+  }
+}
