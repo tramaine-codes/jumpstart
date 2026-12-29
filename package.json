@@ -1,30 +1,30 @@
 {
   "allowScripts": {
-    "esbuild@0.27.2": true,
+    "esbuild@0.28.2": true,
     "fsevents@2.3.3": true
   },
   "author": "Tramaine G. <contact@tramaine.dev> (https://github.com/tramaine-codes)",
   "bugs": "https://github.com/tramaine-codes/jumpstart/issues",
   "dependencies": {
-    "liquidjs": "10.25.2",
+    "liquidjs": "10.31.2",
     "package-directory": "8.2.0"
   },
   "description": "Jumpstart is a small, simple project generator based on my personal preferences.",
   "devDependencies": {
     "@biomejs/biome": "2.6.12",
-    "@commitlint/cli": "20.5.0",
-    "@commitlint/config-conventional": "20.5.0",
-    "@faker-js/faker": "10.4.0",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@faker-js/faker": "10.6.0",
     "@types/node": "26.6.12",
-    "@vitest/coverage-v8": "4.1.2",
-    "del-cli": "7.0.0",
+    "@vitest/coverage-v8": "5.1.2",
+    "del-cli": "8.0.1",
     "husky": "9.1.7",
-    "lint-staged": "16.4.0",
+    "lint-staged": "17.7.1",
     "npm-check-updates": "23.1.1",
-    "testdouble": "3.20.2",
-    "tsx": "4.21.0",
+    "testdouble": "4.1.0",
+    "tsx": "4.23.16",
     "typescript": "7.1.2",
-    "vitest": "4.1.2"
+    "vitest": "5.1.2"
   },
   "engines": {
     "node": "26.15.1",
